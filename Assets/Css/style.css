@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+}
+
+
+.sidebar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 120px;
+    height: 100vh;
+    padding: 0 1.7rem;
+    color: #fff;
+    overflow: hidden;
+    transition: all 0.5s linear;
+    background: black;
+}
+.sidebar:hover{
+    width: 260px;
+    transition: 0.5s;
+}
+
+.sidebar:hover .logo{
+    visibility: visible;
+    transition: 0.5s;
+}
+
+.logo{
+    transition: all 0.5s linear;
+    height: 80px;
+    padding: 16px;
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    border-bottom: 1px solid red;
+    margin-bottom: 20px;
+    font-weight: bold;
+    visibility: hidden;
+}
+
+
+
+
+.menu{
+    height: 88%;
+    position: relative;
+    list-style: none;
+    padding: 0;
+}
+
+.menu li{
+    padding: 1rem;
+    margin: 8px 0;
+    border-radius: 8px;
+    transition: all 0.s ease-in-out;
+}
+
+.menu li:hover,
+.active
+{
+    background: rgb(233, 36, 36);
+}
+
+.menu a{
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.menu a span{
+    overflow: hidden;
+}
+
+.menu a i{
+    font-size: 1.2rem;
+}
+
+.logout {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to bottom,black,red);
+}
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+{
+    "name": "windows10/gsports",
+    "autoload": {
+        "psr-4": {
+            "Windows10\\Gsports\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "App"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}

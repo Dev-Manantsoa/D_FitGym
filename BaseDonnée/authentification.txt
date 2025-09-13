@@ -1,0 +1,7 @@
+pseudo : Dev
+mot de passe : 1234
+
+ou
+
+pseudo : Antsa
+mot de passe : 4321
